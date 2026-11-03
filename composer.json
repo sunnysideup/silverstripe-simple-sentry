@@ -30,10 +30,6 @@
   },
   "minimum-stability": "dev",
   "prefer-stable": true,
-  "bin": [
-    "bin/sake-npm-build-simple-sentry.sh",
-    "bin/sake-npm-watch-simple-sentry.sh"
-  ],
   "authors": [
     {
       "name": "Nicolaas Thiemen Francken",
